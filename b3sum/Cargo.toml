@@ -24,3 +24,11 @@ wild = "2.0.3"
 [dev-dependencies]
 duct = "1.0.0"
 tempfile = "3.1.0"
+
+[patch.crates-io]
+cc = { git = "https://github.com/qnx-ports/cc-rs", branch = "qnx-1.2.62" }
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+rustix = { git = "https://github.com/qnx-ports/rustix", branch = "qnx-1.1.5" }
+memmap2 = { git = "https://github.com/qnx-ports/memmap2-rs", branch = "qnx-v0.9.12" }
+signal-hook-registry = { git = "https://github.com/qnx-ports/signal-hook", branch = "qnx-registry-v1.4.8" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.4.3" }
